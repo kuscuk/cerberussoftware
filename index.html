@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuscuk Web Sitesi</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; }
+    body { 
+        background: linear-gradient(135deg, #e0eafc, #cfdef3);
+        color:#333; 
+        scroll-behavior: smooth;
+    }
+
+    nav { 
+        background:#0d6efd; 
+        padding:20px; 
+        text-align:center; 
+        box-shadow:0 6px 10px rgba(0,0,0,0.15);
+        position: sticky;
+        top:0;
+        z-index: 1000;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    nav button { 
+        background:none; 
+        border:none; 
+        color:white; 
+        font-size:16px; 
+        margin:0 15px; 
+        cursor:pointer; 
+        padding:12px 20px; 
+        transition:0.4s; 
+        font-weight:600;
+    }
+    nav button:hover { 
+        background: rgba(255,255,255,0.25); 
+        border-radius: 12px; 
+        transform: scale(1.05);
+    }
+
+    section { 
+        min-height:100vh; 
+        display:none; 
+        padding:80px 20px; 
+        text-align:center; 
+        transition: all 0.6s ease; 
+        background: rgba(255,255,255,0.95);
+        margin:30px auto;
+        max-width: 1100px;
+        border-radius: 15px;
+        box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+    section.active { 
+        display:block; 
+        animation:fadeSlide 0.8s ease forwards; 
+    }
+    
+    h1 { 
+        margin-bottom:20px; 
+        font-size:42px; 
+        color:#0d3b99;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+    p { 
+        font-size:19px; 
+        line-height:1.8; 
+        max-width:750px; 
+        margin:15px auto; 
+        color:#333;
+    }
+
+    @keyframes fadeSlide { 
+        0% {opacity:0; transform: translateY(30px);}
+        100% {opacity:1; transform: translateY(0);}
+    }
+
+    /* Hizmetler kutucukları */
+    .services-container { display:flex; flex-wrap:wrap; justify-content:center; gap:25px; margin-top:35px; }
+    .service-box { 
+        background: #0d6efd; 
+        color:white; 
+        padding:35px 25px; 
+        border-radius:18px; 
+        width:260px; 
+        font-weight:bold; 
+        font-size:19px; 
+        cursor:pointer; 
+        transition:0.4s; 
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .service-box:hover { 
+        background: #084298; 
+        transform: translateY(-7px) scale(1.05); 
+        box-shadow: 0 15px 30px rgba(0,0,0,0.25); 
+    }
+
+    /* İletişim kutusu */
+    .contact-box { 
+        display:inline-block; 
+        padding:22px 50px; 
+        background:#25D366; 
+        color:white; 
+        font-weight:bold; 
+        font-size:21px; 
+        border-radius:16px; 
+        cursor:pointer; 
+        transition:0.4s; 
+        text-decoration:none;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .contact-box:hover { 
+        background:#1ebe5a; 
+        transform: translateY(-5px) scale(1.05); 
+        box-shadow:0 15px 30px rgba(0,0,0,0.25);
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+        .services-container{flex-direction:column;align-items:center;}
+        .service-box{width:80%;}
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <button data-target="hakkimizda">Hakkımızda</button>
+    <button data-target="isgecmisi">İş Geçmişi</button>
+    <button data-target="hizmetler">Hizmetler</button>
+    <button data-target="iletisim">İletişim</button>
+</nav>
+
+<section id="hakkimizda" class="active">
+    <h1>Hakkımızda</h1>
+    <p>2025 yılında kurulan firmamız, teknoloji ve yazılım alanında yaratıcı çözümler üretmek için yola çıktı. Amacımız, her müşterimizin ihtiyaçlarını en iyi şekilde anlayarak, onlara özel ve kaliteli projeler sunmak.
+
+Yaptığımız işler arasında sizin istediğiniz web siteleri, hem frontend hem de backend geliştirmeleri, masaüstü uygulamalar ve daha birçok yazılım çözümü yer alıyor. Her proje bizim için bir fırsat: hem yeni şeyler öğrenmek hem de kullanıcı deneyimini mükemmelleştirmek.
+
+İşimize olan tutkumuz ve yenilikçi yaklaşımımız sayesinde, basit bir siteyi bile etkileyici, modern ve işlevsel bir hale getiriyoruz. Müşterilerimizin hayallerini gerçeğe dönüştürmek için her detayı titizlikle planlıyor ve uyguluyoruz.
+
+Biz sadece kod yazmıyoruz; çözümler üretiyoruz, süreçleri kolaylaştırıyoruz ve müşterilerimizin dijital dünyada güçlü bir varlık göstermelerini sağlıyoruz. Hedefimiz, her projemizi bir sanat eseri gibi sunmak ve insanların “İşte bu, tam istediğim gibi!” demesini sağlamak.</p>
+</section>
+
+<section id="isgecmisi">
+    <h1>İş Geçmişi</h1>
+    <p>Daha önce bir müşterimiz olmadı; yani her şey yepyeni ve taze! 🎉
+
+Şu anda ilk 3 müşterimize ücretsiz hizmet sunmayı planlıyoruz. Bu kişiler, bizimle çalışarak hem kendi projelerini hayata geçirecek hem de portföyümüzde yer alacak özel projelerin ilk örneklerini oluşturacak.
+
+Bu projeler, burada İş Geçmişi bölümünde yayınlanacak ve yaptığımız işleri görebileceksiniz. Böylece hem şeffaf hem de güvenilir bir şekilde yeteneklerimizi sergilemiş olacağız.
+
+Eğer siz de bu ilk 3 ücretsiz projeyi yapan kişi olmak istiyorsanız, aşağıdaki İletişim bölümünden Instagram’a giderek bizimle hemen iletişime geçebilirsiniz. 🎯 Eğer bu yazıyı görüyorsanız, şu anda geçerli ücretsiz iş yapıyoruz!</p>
+</section>
+
+<section id="hizmetler">
+    <h1>Hizmetlerimiz</h1>
+    <div class="services-container">
+        <div class="service-box">Web Site (Frontend)</div>
+        <div class="service-box">Web Site (Backend)</div>
+        <div class="service-box">Masaüstü Yazılımlar</div>
+        <div class="service-box">Diğer Yazılım Çözümleri</div>
+    </div>
+</section>
+
+<section id="iletisim">
+    <h1>İletişim</h1>
+    <a href="https://www.instagram.com/cerberus_software/?next=%2F" target="_blank" class="contact-box">Instagram’a Git</a>
+</section>
+
+<script>
+    const buttons = document.querySelectorAll('nav button');
+    const sections = document.querySelectorAll('section');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const target = btn.getAttribute('data-target');
+            sections.forEach(sec => {
+                if(sec.id === target){
+                    sec.classList.add('active');
+                } else {
+                    sec.classList.remove('active');
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
